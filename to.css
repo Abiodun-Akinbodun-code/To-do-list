@@ -7,7 +7,7 @@ body{
 }
 .container{
     width: 400px;
-    background: #fff;
+    background: #0538e0;
     padding: 20px;
     border-radius: 8px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
@@ -15,9 +15,10 @@ body{
 h2{
     text-align: left;
     margin-bottom: 20px;
-    color: #333;
+    color: #ffffff;
 }
 h4{
+    color: white;
 }
 #searchInput{
     width: 80%;
